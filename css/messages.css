@@ -2,7 +2,7 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1524;--card:#18203a;--ink:#e8ecf7;--mute:#98a3c2;--line:#2a3558;--acc:#4fd1d9;--accs:#143a4a;--mine:#2b4a8f;--minet:#fff;--c0:#7aa2ff;--c1:#3ddc9b;--c2:#ff7ac6;--c3:#ffcb3d;--c4:#b49bff;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#0f1524;--card:#18203a;--ink:#e8ecf7;--mute:#98a3c2;--line:#2a3558;--acc:#4fd1d9;--accs:#143a4a;--mine:#2b4a8f;--minet:#fff;--c0:#7aa2ff;--c1:#3ddc9b;--c2:#ff7ac6;--c3:#ffcb3d;--c4:#b49bff;color-scheme:dark}
 *,*::before,*::after{box-sizing:inherit}
-html,body{height:100%}
+html,body{height:100%;height:100dvh}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.5 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow:hidden}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
 h1,h2,h3,.brand{font-family:"Bricolage Grotesque","Instrument Sans",system-ui,sans-serif}
@@ -71,5 +71,19 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 .empty{color:var(--mute);padding:20px;text-align:center}
 [hidden]{display:none!important}
-@media (max-width:760px){.wrap{padding:10px 10px}.top small{display:none}.app{grid-template-columns:1fr}.chat{display:none}.app.open .side{display:none}.app.open .chat{display:flex}.back{display:block}}
+@media (max-width:760px){
+  .wrap{padding:8px 8px calc(10px + env(safe-area-inset-bottom,0px));gap:8px}
+  .top small{display:none}
+  .app{grid-template-columns:1fr;border-radius:16px}
+  .chat{display:none}
+  .app.open .side{display:none}
+  .app.open .chat{display:flex}
+  .back{display:grid;place-items:center}
+  .ch{padding:10px 12px;gap:8px}
+  .msgs{padding:10px 12px}
+  .cmp{padding:8px 10px 10px;gap:6px}
+  .cmp textarea{padding:8px 12px;font-size:15px}
+  .file{max-width:100%}
+  .bub{max-width:min(88%,560px)}
+}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}.msgs{scroll-behavior:auto}}
