@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Events &amp; opportunities · Campus Collaboration Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/events.css"></head>
+<body><div class="wrap">
+<header class="top"><div><h1 style="font-size:22px;margin:0 0 2px;font-weight:700">Events &amp; Opportunities</h1><small class="mute">Hackathons, workshops, technical competitions, research labs and club drives</small></div>
+<div class="tabs" role="tablist"><button role="tab" id="t1" aria-selected="true">Discover</button><button role="tab" id="t2" aria-selected="false">My events <span class="bd" id="bd"></span></button></div></header>
+<div class="layout"><main><div id="fl"></div><div id="ls"></div></main>
+<aside class="side"><div class="card cal"><div class="ch"><button id="pv" aria-label="Previous month">‹</button><h3 id="cm"></h3><button id="nx" aria-label="Next month">›</button></div><div class="cg" id="cg"></div></div>
+<div class="card nx" id="nxt"></div></aside></div></div>
+<dialog id="dd"></dialog><dialog id="dr"></dialog><div class="toast" id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/env.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/hub.js"></script>
+<script src="js/events.js"></script></body></html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Find collaborators · Campus Collaboration Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/collab.css"></head>
+<body><div class="wrap">
+<header class="top"><div><h1 style="font-size:22px;margin:0 0 2px;font-weight:700">Intelligent Student Matching</h1><small class="mute">Discover teammates with complementary skills, shared interests and compatible availability</small></div></header>
+<div class="grid">
+<aside class="side card">
+  <h2>What are you looking for?</h2><p class="mute">Matches re-rank as you change anything.</p>
+  <h3>Skills you need</h3><div class="chips" id="need"></div>
+  <h3>Roles you want on your team</h3><div class="chips" id="want"></div>
+  <h3>Your interests</h3><div class="chips" id="mine"></div>
+  <h3>Your availability</h3>
+  <div class="rg"><input type="range" id="hrs" min="2" max="30" value="8" aria-label="Hours per week"><output id="hout"></output></div>
+  <div class="seg" id="mode" style="margin-top:10px"></div>
+  <details><summary>Fine-tune what matters</summary><div id="wts"></div></details>
+</aside>
+<section>
+  <div class="head"><div><h2 id="cnt"></h2><p class="mute">Best fit first. Open “Why this match” to see how a score was built.</p></div></div>
+  <div id="list"></div>
+</section></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/env.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/hub.js"></script>
+<script src="js/collab.js"></script></body></html>

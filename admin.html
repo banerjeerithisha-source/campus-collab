@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Admin · Campus Collaboration Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/admin.css"></head>
+<body><div class="wrap">
+<header class="top"><div><span class="brand">Campus Collaboration Hub</span><small>Administrator Panel</small></div><div class="who"><span>Signed in as</span><b id="admin-user-name">Dr. S. Banerjee</b><span class="pill">Administrator</span></div></header>
+<div class="grid"><nav class="card nav" id="nav" aria-label="Admin sections"></nav><main id="main"></main></div></div>
+<dialog id="dg"><h2 id="dt"></h2><form id="df" novalidate><div id="dbody"></div><div class="dr"><button type="button" class="btn g" id="dx">Cancel</button><button class="btn" id="dok">Confirm</button></div></form></dialog>
+<div class="toast" id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/env.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/hub.js"></script>
+<script src="js/admin.js"></script></body></html>

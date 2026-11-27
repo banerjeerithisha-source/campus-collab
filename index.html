@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Campus Collaboration Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/index.css"></head>
+<body>
+<nav><div class="w">
+  <a class="brand" href="#top"><svg class="logo" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 3"/><circle cx="13" cy="13" r="4.5" fill="currentColor"/><circle cx="21" cy="8" r="2.6" fill="var(--c0)"/><circle cx="6" cy="19" r="2.6" fill="var(--c2)"/></svg>Campus Collaboration Hub</a>
+  <div class="links"><a class="t" href="#features">Features</a><button class="b g" data-open="login">Log in</button><button class="b p" data-open="signup">Sign up</button></div>
+</div></nav>
+
+<main id="top">
+<section class="w hero">
+  <div>
+    <h1>Find the right teammates on your campus.</h1>
+    <p class="lead">Match with students who have the skills your idea needs, form a team, and turn it into a working product. All inside your college.</p>
+    <div class="cta"><button class="b p l" data-open="signup">Create your profile</button><a class="b g l" href="#features">See what’s inside</a></div>
+  </div>
+  <svg class="viz" viewBox="0 0 440 400" role="img" aria-label="A student at the centre, surrounded by skills and teammates">
+    <circle class="ring" cx="220" cy="200" r="70"/><circle class="ring" cx="220" cy="200" r="120"/><circle class="ring" cx="220" cy="200" r="170"/>
+    <g class="sp"><line x1="220" y1="200" x2="330" y2="110"/><line x1="220" y1="200" x2="95" y2="140"/><line x1="220" y1="200" x2="150" y2="320"/><line x1="220" y1="200" x2="350" y2="285"/><line x1="220" y1="200" x2="260" y2="45"/></g>
+    <circle class="core" cx="220" cy="200" r="30"/>
+    <text x="220" y="205" text-anchor="middle" style="fill:var(--card);stroke:none;font-size:15px">You</text>
+    <g class="n" style="animation-delay:.2s"><circle cx="330" cy="110" r="13" fill="var(--c0)"/><text x="348" y="114">React</text></g>
+    <g class="n" style="animation-delay:.35s"><circle cx="95" cy="140" r="11" fill="var(--c1)"/><text x="78" y="118" text-anchor="start">Data</text></g>
+    <g class="n" style="animation-delay:.5s"><circle cx="150" cy="320" r="14" fill="var(--c2)"/><text x="60" y="352">UI design</text></g>
+    <g class="n" style="animation-delay:.65s"><circle cx="350" cy="285" r="10" fill="var(--c3)"/><text x="288" y="318">Pitching</text></g>
+    <g class="n" style="animation-delay:.8s"><circle cx="260" cy="45" r="12" fill="var(--c4)"/><text x="278" y="42">Leadership</text></g>
+  </svg>
+</section>
+
+<section class="sec" id="features"><div class="w">
+  <h2>Everything a team needs, in one place</h2>
+  <p class="sub">From finding people to shipping together.</p>
+  <div class="feat">
+    <div class="f"><i style="background:var(--c0)"></i><div><h3>Profiles and skill graph</h3><p>Show what you can do, how well you know it, and when you’re free to work.</p></div></div>
+    <div class="f"><i style="background:var(--c1)"></i><div><h3>Smart matching</h3><p>Get suggestions based on complementary skills, shared interests and availability.</p></div></div>
+    <div class="f"><i style="background:var(--c2)"></i><div><h3>Project marketplace</h3><p>Post a project, list the skills you need, and review who applies.</p></div></div>
+    <div class="f"><i style="background:var(--c3)"></i><div><h3>Team spaces</h3><p>Invite members, assign roles and follow progress together.</p></div></div>
+    <div class="f"><i style="background:var(--c4)"></i><div><h3>Built-in chat</h3><p>Direct messages, project channels and file sharing, with no app switching.</p></div></div>
+    <div class="f"><i style="background:var(--c0)"></i><div><h3>Events and opportunities</h3><p>Hackathons, workshops, research openings and club drives in one feed.</p></div></div>
+    <div class="f"><i style="background:var(--c1)"></i><div><h3>AI assistant</h3><p>Search for collaborators in plain language, spot skill gaps and get project ideas.</p></div></div>
+    <div class="f"><i style="background:var(--c2)"></i><div><h3>Admin tools</h3><p>Student verification, moderation and participation insights for the college.</p></div></div>
+  </div>
+</div></section>
+
+<section class="sec end"><div class="w">
+  <h2>Your next teammate is already on campus.</h2>
+  <div class="cta"><button class="b p l" data-open="signup">Sign up with your college email</button></div>
+</div></section>
+</main>
+<footer><div class="w">Campus Collaboration Hub</div></footer>
+
+<dialog id="dlg" aria-label="Log in or sign up">
+  <button class="x" id="close" aria-label="Close">×</button>
+  <div class="tabs" role="tablist"><button role="tab" id="t-login" data-tab="login">Log in</button><button role="tab" id="t-signup" data-tab="signup">Sign up</button></div>
+  <div class="role-tabs" style="display:flex;gap:6px;background:var(--bg);padding:4px;border-radius:12px;margin:14px 0 16px">
+    <button type="button" class="role-btn on" data-role="student" style="flex:1;padding:8px 12px;border-radius:9px;font-size:13px;font-weight:600;background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(20,33,61,.12);border:0;cursor:pointer;transition:background .2s,color .2s">🎓 Student</button>
+    <button type="button" class="role-btn" data-role="admin" style="flex:1;padding:8px 12px;border-radius:9px;font-size:13px;font-weight:600;background:transparent;color:var(--mute);border:0;cursor:pointer;transition:background .2s,color .2s">🛡️ College Admin</button>
+  </div>
+  <form id="f" novalidate>
+    <label id="nm">Full name<input name="name" autocomplete="name" placeholder="Alex Morgan"></label>
+    <label id="em-lbl">College email<input name="email" type="email" autocomplete="email" placeholder="you@college.edu"></label>
+    <label>Password<input name="pw" type="password" autocomplete="current-password" minlength="8" placeholder="••••••••"></label>
+    <button class="b p l" id="go" type="submit"></button>
+    <p class="msg" id="msg" role="status"></p>
+    <p id="demoHint" style="font-size:12px;color:var(--mute);text-align:center;margin:10px 0 0">Demo login: <code>riya@college.edu</code> · <code>password123</code></p>
+  </form>
+</dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/env.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/hub.js"></script>
+<script src="js/index.js"></script></body></html>

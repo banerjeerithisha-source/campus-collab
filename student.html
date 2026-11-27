@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your profile · Campus Collaboration Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/student.css"></head>
+<body><div class="wrap">
+<header class="top">
+  <div>
+    <h1 style="font-size:22px;margin:0 0 2px;font-weight:700">Collaboration Profile</h1>
+    <small id="userSub" class="mute">Showcase your skills, availability, and interests to teammates across campus</small>
+  </div>
+  <div style="display:flex;align-items:center;gap:12px">
+    <span id="saved" class="saved" role="status">All changes saved</span>
+  </div>
+</header>
+<div class="grid">
+<aside class="side card">
+  <div class="id"><div class="av" id="av"></div><div style="min-width:0"><input class="nm" data-k="name" placeholder="Your name" aria-label="Name"><div class="row"><input data-k="dept" placeholder="Department" aria-label="Department"><select id="sem" data-k="sem" aria-label="Semester"></select></div></div></div>
+  <textarea data-k="bio" rows="3" placeholder="What do you build, and what do you want to learn?" aria-label="Bio"></textarea>
+  <div class="meter"><svg width="76" height="76" viewBox="0 0 76 76" aria-hidden="true"><g transform="rotate(-90 38 38)"><circle class="bg" cx="38" cy="38" r="32"/><circle class="fg" id="ring" cx="38" cy="38" r="32" stroke-dasharray="201"/></g></svg><div><b id="pct"></b><span id="next"></span></div></div>
+  <h3>Links</h3>
+  <label class="lnk">GitHub<input data-k="github" placeholder="github.com/you"></label>
+  <label class="lnk">LinkedIn<input data-k="linkedin" placeholder="linkedin.com/in/you"></label>
+  <label class="lnk">Portfolio<input data-k="portfolio" placeholder="yoursite.dev"></label>
+  <h3>Time you can give</h3>
+  <div class="hrs"><input type="range" min="1" max="30" data-k="hours" aria-label="Hours per week"><output id="hrs"></output></div>
+  <h3>How you like to work</h3>
+  <div class="seg" id="mode"></div>
+  <h3>Roles you enjoy</h3>
+  <div class="chips" id="roles"></div>
+  <label class="tog"><span>Open to joining teams<br><span class="mute" style="font-size:13px">Shows you in collaborator search</span></span><input type="checkbox" data-k="open"><span class="sw"></span></label>
+</aside>
+<section class="main">
+  <div class="card">
+    <h2>Skill graph</h2><p class="mute">Closer to the centre means stronger. Select a skill to change its level.</p>
+    <div class="legend" id="legend"></div>
+    <svg class="graph" viewBox="0 0 640 520" role="img" aria-label="Skill graph"><g id="rings"></g><g id="nodes"></g></svg>
+    <div class="panel" id="panel"></div>
+  </div>
+  <div class="card">
+    <h2>Skills</h2><p class="mute">Technical and non-technical. Add as many as you can back up.</p>
+    <div class="add"><input id="sk" list="sug" placeholder="e.g. React, UI design, Public speaking" aria-label="Skill name"><select id="cat" aria-label="Category"></select><button class="btn" id="addsk">Add skill</button></div>
+    <datalist id="sug"></datalist>
+    <div id="skills"></div>
+  </div>
+  <div class="card two"><div><h3>Interests</h3><div class="chips" id="interests"></div></div><div><h3>Looking for in teammates</h3><div class="chips" id="looking"></div></div></div>
+  <div class="card">
+    <h2>Projects and achievements</h2>
+    <div class="padd"><select id="ptype" aria-label="Type"><option>Project</option><option>Achievement</option></select><input id="ptitle" placeholder="Title" aria-label="Title"><input id="prole" placeholder="Your role" aria-label="Your role"><button class="btn" id="addp">Add</button></div>
+    <div id="plist" style="margin-top:10px"></div>
+  </div>
+</section></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/env.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/hub.js"></script>
+<script src="js/student.js"></script></body></html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Team workspace · Campus Collaboration Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/workplace.css"></head>
+<body><div class="wrap">
+<header class="top"><div><h1 style="font-size:22px;margin:0 0 2px;font-weight:700">Team Workspace</h1><small class="mute">Collaborate with your team, assign roles, manage sprint tasks, and track shipping progress</small></div></header>
+<div class="tabs" id="tabs"></div>
+<div class="layout">
+<div class="col">
+  <div class="card"><div class="hd"><div><h2 id="tn"></h2><p class="mute" id="td"></p><div class="dots" id="dots"></div></div><div style="text-align:right"><span class="chip" id="acc"></span><div style="margin-top:10px"><button class="btn" id="inv">Invite member</button></div></div></div></div>
+  <div class="card"><div class="sec"><h3>Members</h3></div><div id="mem"></div><p class="mute" style="font-size:13px;margin-top:10px" id="rule"></p></div>
+  <div class="card"><div class="sec"><h3>Tasks</h3></div><div class="add"><input id="tt" placeholder="Add a task" aria-label="Task title" maxlength="80"><select id="ta" aria-label="Assign to"></select><button class="btn" id="tb">Add</button></div><div id="tl"></div></div>
+</div>
+<div class="col">
+  <div class="card"><h3 style="margin-bottom:12px">Progress</h3><div class="pr"><svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><g transform="rotate(-90 42 42)"><circle class="bg" cx="42" cy="42" r="34"/><circle class="fg" id="ring" cx="42" cy="42" r="34" stroke-dasharray="214"/></g></svg><div><div class="big" id="pct"></div><div class="cn" id="cn"></div></div></div><div id="pbs" style="margin-top:12px"></div></div>
+  <div class="card"><h3 style="margin-bottom:4px">Activity</h3><div id="feed"></div></div>
+</div></div></div>
+
+<dialog id="dc"><h2 id="ct"></h2><div id="cl"></div><div class="row"><button class="btn g" data-close>Close</button></div></dialog>
+<dialog id="dm"><h2 id="mt"></h2><label class="f" id="pw"><span>Permission</span><select id="ps"></select></label><div style="display:grid;gap:8px"><button class="btn g" id="rp">Replace with someone else</button><button class="btn d" id="rm">Remove from team</button></div><div class="row"><button class="btn g" data-close>Done</button></div></dialog>
+<dialog id="dn"><h2>Create a team</h2><form id="fn" novalidate><label class="f"><span>Team name</span><input name="name" maxlength="50" placeholder="e.g. Fest app crew"></label><label class="f"><span>What is it for?</span><input name="desc" maxlength="120" placeholder="One line on the goal"></label>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px"><div class="f"><span>Team size</span><div class="step"><button type="button" id="nm" aria-label="Fewer">−</button><output id="ns">4</output><button type="button" id="np" aria-label="More">+</button></div></div><label class="f"><span>Your role</span><select name="role"></select></label></div>
+<p class="err" id="ne" role="alert"></p><div class="row"><button type="button" class="btn g" data-close>Cancel</button><button class="btn" type="submit">Create team</button></div></form></dialog>
+<div class="toast" id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/env.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/hub.js"></script>
+<script src="js/workplace.js"></script></body></html>

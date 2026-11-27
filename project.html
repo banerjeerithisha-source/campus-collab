@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Project marketplace · Campus Collaboration Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/project.css"></head>
+<body><div class="wrap">
+<header class="top"><div><h1 style="font-size:22px;margin:0 0 2px;font-weight:700">Project Marketplace</h1><small class="mute">Publish project listings, recruit collaborators, or apply to join active student builds</small></div>
+<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><div class="tabs" role="tablist"><button role="tab" id="tb" aria-selected="true">Browse</button><button role="tab" id="tm" aria-selected="false">My projects <span class="bd" id="bd"></span></button></div><button class="btn" id="post">+ Post a project</button></div></header>
+
+<div id="vb"><div class="filters"><input id="q" type="search" placeholder="Search projects, skills or people" aria-label="Search"><div class="seg" id="mode"></div></div>
+<div class="chips" id="cats" style="margin-bottom:18px"></div><div class="grid" id="out"></div></div>
+<div id="vm" hidden><div class="grid" id="mine" style="grid-template-columns:1fr"></div></div>
+</div>
+
+<dialog id="dp"><h2>Post a project</h2><form id="fp" novalidate>
+<label class="f"><span>Title</span><input name="title" maxlength="60" placeholder="e.g. Smart hostel energy dashboard"></label>
+<label class="f"><span>What are you building?</span><textarea name="desc" rows="3" maxlength="300" placeholder="What the project is and what you want to achieve"></textarea></label>
+<div class="f"><span>Skills you need</span><div class="chips" id="pskills" style="margin-top:8px"></div></div>
+<div class="two"><label class="f"><span>Type</span><select name="cat"></select></label><label class="f"><span>Duration</span><select name="dur"></select></label></div>
+<div class="two"><div class="f"><span>Team size (including you)</span><div class="step"><button type="button" id="mn" aria-label="Fewer">−</button><output id="sz">4</output><button type="button" id="pl" aria-label="More">+</button></div></div><div class="f"><span>Collaboration mode</span><div class="seg" id="pmode"></div></div></div>
+<p class="err" id="perr" role="alert"></p><div class="row"><button type="button" class="btn g" data-close>Cancel</button><button class="btn" type="submit">Publish project</button></div></form></dialog>
+
+<dialog id="da"><h2 id="at"></h2><p id="am" style="color:var(--mute);margin:0 0 14px"></p><form id="fa">
+<label class="f"><span>Why would you be a good fit?</span><textarea name="msg" rows="4" maxlength="300" placeholder="Share what you can bring. A sentence or two is enough."></textarea></label>
+<div class="row"><button type="button" class="btn g" data-close>Cancel</button><button class="btn" type="submit">Send application</button></div></form></dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/env.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/hub.js"></script>
+<script src="js/project.js"></script></body></html>
